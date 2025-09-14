@@ -1,5 +1,5 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
+  <img alt="Vue logo" src="./assets/Yiksi Official Logo-01 1 (1).png">
   <HelloWorld msg="Welcome to Your Vue.js App"/>
 </template>
 
